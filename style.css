@@ -1,0 +1,27 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+*{
+    
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     transition: all 0.5s linear;
+}
+body{
+     font-family:"Plus Jakarta Sans", sans-serif;
+     background-color:black;
+     color: white;
+}
+
+.large-text{
+     font-size: 64px ;
+     font-weight: 700;
+}
+
+.position-relative{
+     color: black;
+}
+.text-dark{
+     color: white;
+}
